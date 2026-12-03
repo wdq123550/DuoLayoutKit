@@ -22,6 +22,9 @@ let package = Package(
             name: "DuoLayoutKit",
             dependencies: [
                 .product(name: "DeviceKit", package: "DeviceKit"),
+            ],
+            resources: [
+                .copy("PrivacyInfo.xcprivacy")
             ]
         ),
         .testTarget(
